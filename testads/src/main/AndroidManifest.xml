@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="假广告测试"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <!-- 名字里故意不带 splash：避免触发"同包名广告页重新计时"，干扰普通场景 -->
+        <activity
+            android:name=".AdActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 模拟 B 站 HotSplashActivity：App 已在前台时单独拉起的广告页 -->
+        <activity
+            android:name=".HotSplashActivity"
+            android:exported="true" />
+
+        <!-- 模拟微信小程序：包名和宿主一样，只有类名里带 appbrand -->
+        <activity
+            android:name=".appbrand.AppBrandUI"
+            android:exported="true" />
+    </application>
+</manifest>

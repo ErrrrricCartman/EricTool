@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/PageTitle"
+            android:text="@string/app_name" />
+
+        <LinearLayout
+            android:id="@+id/cardSkip"
+            style="@style/HomeCard">
+
+            <TextView
+                style="@style/HomeCardTitle"
+                android:text="@string/skip_title" />
+
+            <TextView
+                style="@style/Hint"
+                android:text="@string/skip_summary" />
+
+            <TextView
+                android:id="@+id/skipStatus"
+                style="@style/HomeCardStatus" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardSms"
+            style="@style/HomeCard">
+
+            <TextView
+                style="@style/HomeCardTitle"
+                android:text="@string/sms_title" />
+
+            <TextView
+                style="@style/Hint"
+                android:text="@string/sms_summary" />
+
+            <TextView
+                android:id="@+id/smsStatus"
+                style="@style/HomeCardStatus" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

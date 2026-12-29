@@ -1,0 +1,46 @@
+# Gradle and Android tooling
+.gradle/
+build/
+.build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+.avd/
+.idea/
+*.iml
+local.properties
+
+# Local packages, source snapshots and handoff notes
+/backup/
+/diag/
+/dist/
+/release/
+/doc/HANDOFF.md
+*.apk
+*.aab
+*.apks
+*.idsig
+
+# Private configuration and signing material
+secrets/
+relay-url.txt
+.env
+.env.*
+!.env.example
+*.env
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+
+# Logs and local caches
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+Thumbs.db
+.DS_Store

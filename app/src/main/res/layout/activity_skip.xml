@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/skip_title"
+            android:textColor="@color/text_primary"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            style="@style/Card"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/statusHint"
+                style="@style/Hint"
+                android:layout_marginTop="6dp"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/setupButtons"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/openAccessibility"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_primary"
+                    android:gravity="center"
+                    android:text="@string/open_accessibility"
+                    android:textColor="@color/on_accent"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/openAppInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/button_secondary"
+                    android:gravity="center"
+                    android:paddingStart="18dp"
+                    android:paddingEnd="18dp"
+                    android:text="@string/open_app_info"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <LinearLayout style="@style/Row">
+
+                <TextView
+                    style="@style/Title"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/total_label" />
+
+                <TextView
+                    android:id="@+id/total"
+                    style="@style/Value" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <Switch
+                android:id="@+id/switchEnabled"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/switch_enabled" />
+
+            <View style="@style/Divider" />
+
+            <Switch
+                android:id="@+id/switchBubble"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/switch_bubble" />
+
+            <View style="@style/Divider" />
+
+            <LinearLayout
+                android:id="@+id/rowWindow"
+                style="@style/Row">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Title"
+                        android:text="@string/window_title" />
+
+                    <TextView
+                        style="@style/Hint"
+                        android:text="@string/window_hint" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/windowValue"
+                    style="@style/Value" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <LinearLayout
+                android:id="@+id/rowRules"
+                style="@style/Row">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Title"
+                        android:text="@string/rules_title" />
+
+                    <TextView
+                        style="@style/Hint"
+                        android:text="@string/rules_row_hint" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/rulesValue"
+                    style="@style/Value" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <LinearLayout
+                android:id="@+id/rowExcluded"
+                style="@style/Row">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Title"
+                        android:text="@string/excluded_title" />
+
+                    <TextView
+                        style="@style/Hint"
+                        android:text="@string/excluded_hint" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/excludedValue"
+                    style="@style/Value" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <Switch
+                android:id="@+id/switchDiagnose"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/switch_diagnose" />
+
+            <TextView
+                style="@style/Hint"
+                android:layout_marginTop="0dp"
+                android:paddingEnd="60dp"
+                android:paddingBottom="16dp"
+                android:text="@string/switch_diagnose_hint" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Card"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                style="@style/Title"
+                android:text="@string/vision_title" />
+
+            <TextView
+                android:id="@+id/visionStatus"
+                style="@style/Hint"
+                android:layout_marginTop="6dp"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/visionLast"
+                style="@style/Hint"
+                android:layout_marginTop="6dp" />
+
+            <Switch
+                android:id="@+id/switchVisionTips"
+                style="@style/Title"
+                android:layout_marginTop="6dp"
+                android:minHeight="60dp"
+                android:text="@string/switch_vision_tips" />
+
+            <TextView
+                android:id="@+id/visionTest"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/button_secondary"
+                android:gravity="center"
+                android:text="@string/vision_test"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/visionTestResult"
+                style="@style/Hint"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/records_title"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:id="@+id/records"
+            style="@style/Card"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>

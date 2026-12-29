@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/PageTitle"
+            android:text="@string/sms_title" />
+
+        <LinearLayout
+            style="@style/Card"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/statusHint"
+                style="@style/Hint"
+                android:layout_marginTop="6dp"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/setupButtons"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/grantSms"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_primary"
+                    android:gravity="center"
+                    android:text="@string/sms_grant"
+                    android:textColor="@color/on_accent"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/openAppInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/button_secondary"
+                    android:gravity="center"
+                    android:paddingStart="18dp"
+                    android:paddingEnd="18dp"
+                    android:text="@string/open_app_info"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <Switch
+                android:id="@+id/switchCopy"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/sms_switch_copy" />
+
+            <View style="@style/Divider" />
+
+            <Switch
+                android:id="@+id/switchNotify"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/sms_switch_notify" />
+
+            <TextView
+                android:id="@+id/rowNotifyPermission"
+                style="@style/Hint"
+                android:layout_marginTop="0dp"
+                android:paddingBottom="16dp"
+                android:text="@string/sms_notify_permission"
+                android:textColor="@color/warn" />
+
+            <View style="@style/Divider" />
+
+            <LinearLayout style="@style/Row">
+
+                <TextView
+                    style="@style/Title"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/sms_last" />
+
+                <TextView
+                    android:id="@+id/lastValue"
+                    style="@style/Value"
+                    android:gravity="end"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <Switch
+                android:id="@+id/switchRelay"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/sms_switch_relay" />
+
+            <TextView
+                android:id="@+id/relayHint"
+                style="@style/Hint"
+                android:layout_marginTop="0dp"
+                android:paddingBottom="16dp" />
+
+            <View style="@style/Divider" />
+
+            <Switch
+                android:id="@+id/switchRelayAutoOff"
+                style="@style/Title"
+                android:minHeight="60dp"
+                android:text="@string/sms_switch_relay_auto_off" />
+
+            <View style="@style/Divider" />
+
+            <LinearLayout style="@style/Row">
+
+                <TextView
+                    style="@style/Title"
+                    android:layout_width="wrap_content"
+                    android:text="@string/sms_relay_last" />
+
+                <TextView
+                    android:id="@+id/relayLast"
+                    style="@style/Value"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:gravity="end"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <TextView
+                style="@style/Title"
+                android:layout_marginTop="16dp"
+                android:text="@string/sms_relay_url" />
+
+            <EditText
+                android:id="@+id/relayUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/sms_relay_url_hint"
+                android:importantForAutofill="no"
+                android:inputType="textUri"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/relayTest"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="18dp"
+                android:background="@drawable/button_secondary"
+                android:gravity="center"
+                android:text="@string/sms_relay_test"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Card"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                style="@style/Title"
+                android:text="@string/sms_try" />
+
+            <EditText
+                android:id="@+id/sample"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="top|start"
+                android:hint="@string/sms_try_hint"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tryResult"
+                style="@style/Hint"
+                android:layout_marginTop="6dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tryExtract"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_secondary"
+                android:gravity="center"
+                android:text="@string/sms_try_button"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Card"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                style="@style/Title"
+                android:text="@string/sms_tips_title" />
+
+            <TextView
+                style="@style/Hint"
+                android:layout_marginTop="6dp"
+                android:text="@string/sms_tips" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

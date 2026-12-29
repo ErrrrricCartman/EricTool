@@ -1,0 +1,20 @@
+[Unit]
+Description=EricTool SMS code relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/erictool-relay.env
+ExecStart=/usr/libexec/platform-python -I /opt/erictool-relay/relay.py
+Restart=always
+RestartSec=3
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+MemoryMax=96M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target
